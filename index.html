@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendário de oftalmologia 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF7F2;--card:#fff;--ink:#1F1A15;--soft:#6B6158;--line:#E8E1D6;--yes:#2F7D4F;--no:#B3261E;--hi:#FFF6E3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px 80px}
+header.top{padding:44px 0 16px}
+h1{font:800 clamp(30px,5vw,46px)/1.05 Archivo,sans-serif;margin:0 0 10px}
+.top p{color:var(--soft);margin:0;max-width:68ch}
+nav{position:sticky;top:0;z-index:3;background:var(--bg);display:flex;flex-wrap:wrap;gap:8px;padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:22px}
+nav a{text-decoration:none;color:var(--ink);font:700 15px Archivo,sans-serif;padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+nav a.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+nav a:focus-visible,button:focus-visible{outline:3px solid #B87500;outline-offset:2px}
+h2{font:800 28px/1.1 Archivo,sans-serif;margin:0 0 6px}
+.lead{color:var(--soft);margin:0 0 18px}
+.year{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin:0 0 22px}
+.year a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 2px;text-align:center;font:700 13px Archivo,sans-serif}
+.year a span{display:block;font:500 12px -apple-system,sans-serif;color:var(--soft)}
+.year a.has{background:var(--ink);color:#fff;border-color:var(--ink)}.year a.has span{color:#D9D2C7}
+.stat{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;color:var(--soft);margin-bottom:18px}
+.stat b{color:var(--ink)}
+.month{font:700 14px Archivo,sans-serif;color:var(--soft);border-bottom:1px solid var(--line);padding:18px 0 8px;margin:0 0 12px;scroll-margin-top:80px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px;display:grid;grid-template-columns:86px minmax(0,1fr) auto;gap:6px 16px;align-items:start}
+.item.yes{border-color:#B9DCC6;background:#F5FBF7}.item.no{opacity:.6}
+.dt{font:800 22px/1 Archivo,sans-serif}.dt small{display:block;font:500 13px -apple-system,sans-serif;color:var(--soft);margin-top:4px}
+.nm{font:700 17px/1.3 Archivo,sans-serif;margin:0 0 4px}
+.why{margin:0 0 6px;font-size:15px}.idea{margin:0;font-size:15px;color:var(--soft)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;margin:0 6px 6px 0;background:#EFEAE2}
+.tag.pac{background:#E6F1FF;color:#063A82}.tag.med{background:#FFF1DA;color:#7A4A00}
+.tag.warn{background:var(--hi);color:#7A4A00}.tag.chk{background:#FDE7E4;color:#8A1C14}
+.yn{display:flex;gap:6px}
+.yn button{font:700 14px Archivo,sans-serif;min-height:44px;min-width:58px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.yn button.s.on{background:var(--yes);border-color:var(--yes);color:#fff}
+.yn button.n.on{background:var(--no);border-color:var(--no);color:#fff}
+.near{background:var(--hi);border:1px solid #F0DDB4;border-radius:10px;padding:12px 16px;margin:0 0 18px;font-size:15px}
+.near ul{margin:6px 0 0;padding-left:20px}
+.tab{display:none}.tab.on{display:block}
+footer{color:var(--soft);font-size:14px;margin-top:30px}
+@media(max-width:640px){.item{grid-template-columns:minmax(0,1fr)}.yn{justify-content:flex-start}.year{grid-template-columns:repeat(6,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>Calendário de oftalmologia 2027</h1>
+<p>Postagens do Penido Burnier, do Laser Campinas e as datas da saúde que fazem sentido para oftalmologia em 2027. Cada data mostra o dia da semana. Marque <b>Sim</b> ou <b>Não</b> para dizer se a postagem faz sentido.</p>
+</header>
+<nav><a href="#penido" data-k="penido">Penido Burnier</a><a href="#laser" data-k="laser">Laser Campinas</a><a href="#padrao" data-k="padrao">Postagens padrão</a></nav>
+
+<section class="tab" id="tab-penido"></section>
+<section class="tab" id="tab-laser"></section>
+<section class="tab" id="tab-padrao"></section>
+
+<footer>As marcações de Sim e Não ficam salvas neste navegador (no mesmo computador ou celular em que você marcou). Conteúdo educativo e institucional, sem promessa de resultado, dentro da Resolução CFM 2.336/2023.</footer>
+</div>
+<script>
+{
+const D={"padrao": [{"d": "2027-01-04", "t": "dia", "n": "Dia Mundial do Braille", "w": "Data da ONU sobre acessibilidade e inclusão de pessoas cegas ou com baixa visão.", "i": "Homenagem a Louis Braille e reflexão sobre inclusão; gancho para falar de prevenção da cegueira evitável.", "c": "ok"}, {"d": "2027-01-31", "t": "dia", "n": "Dia Mundial de Combate à Hanseníase (Janeiro Roxo)", "w": "Hanseníase pode afetar pálpebras, córnea e a sensibilidade do olho.", "i": "Hanseníase também é assunto de oftalmologista: sinais nos olhos e importância do acompanhamento.", "c": "ok"}, {"d": "2027-02-01", "t": "mes", "n": "Fevereiro Roxo (lúpus, fibromialgia e Alzheimer)", "w": "Quem trata lúpus com hidroxicloroquina precisa de exames periódicos de retina.", "i": "Usa hidroxicloroquina? Por que o exame de retina faz parte do seu tratamento.", "c": "ok"}, {"d": "2027-03-12", "t": "dia", "n": "Dia Mundial do Glaucoma", "w": "Principal causa de cegueira irreversível no mundo. A Semana Mundial do Glaucoma acontece em torno desta data (em 2026 foi 8 a 14/03; a de 2027 a World Glaucoma Association ainda divulga).", "i": "Glaucoma não dói e não avisa: por que medir a pressão do olho.", "c": "ok"}, {"d": "2027-04-01", "t": "mes", "n": "Abril Marrom (prevenção da cegueira)", "w": "Campanha nacional sobre doenças que podem levar à cegueira: catarata, glaucoma, retinopatia diabética, descolamento de retina, degeneração macular. O marrom é a cor da íris da maioria dos brasileiros.", "i": "Abril Marrom: a maioria dos casos de cegueira pode ser evitada. Série com as principais causas.", "c": "ok"}, {"d": "2027-04-07", "t": "dia", "n": "Dia Mundial da Saúde", "w": "Data da OMS sobre saúde em geral.", "i": "Saúde também se vê: o exame de vista dentro do check-up anual.", "c": "ok"}, {"d": "2027-04-08", "t": "dia", "n": "Dia Nacional do Sistema Braille", "w": "Data brasileira de acessibilidade para pessoas com deficiência visual.", "i": "Inclusão e acessibilidade (se não tiver usado o 04/01).", "c": "ok"}, {"d": "2027-05-01", "t": "mes", "n": "Maio Amarelo (segurança no trânsito)", "w": "Enxergar bem é condição para dirigir com segurança.", "i": "Você enxerga bem para dirigir? Visão noturna, ofuscamento e o exame da CNH.", "c": "ok"}, {"d": "2027-05-07", "t": "dia", "n": "Dia do Oftalmologista", "w": "Dia da especialidade.", "i": "Homenagem aos oftalmologistas da equipe e aos médicos parceiros.", "c": "ok"}, {"d": "2027-05-12", "t": "dia", "n": "Dia do Enfermeiro / Dia Internacional da Enfermagem", "w": "Abre a Semana da Enfermagem (12 a 20/05).", "i": "Homenagem à enfermagem que cuida de cada paciente antes, durante e depois da cirurgia.", "c": "ok"}, {"d": "2027-05-20", "t": "dia", "n": "Dia do Técnico e do Auxiliar de Enfermagem", "w": "Fecha a Semana da Enfermagem.", "i": "Homenagem aos técnicos e auxiliares (pode ser junto com o 12/05 se preferir 1 post só).", "c": "ok"}, {"d": "2027-05-26", "t": "dia", "n": "Dia Nacional de Combate ao Glaucoma", "w": "Instituído pela Lei 10.456/2002. O CBO faz a campanha \"24 Horas pelo Glaucoma\" nesse mês.", "i": "Quem tem mais risco de glaucoma: histórico familiar, idade, miopia alta, uso de corticoide.", "c": "ok"}, {"d": "2027-05-31", "t": "dia", "n": "Dia Mundial sem Tabaco", "w": "Cigarro aumenta o risco de catarata, degeneração macular e olho seco.", "i": "O que o cigarro faz com os seus olhos.", "c": "ok"}, {"d": "2027-06-13", "t": "dia", "n": "Dia Internacional de Conscientização sobre o Albinismo", "w": "Albinismo afeta a visão: sensibilidade à luz, baixa visão, nistagmo.", "i": "Albinismo e visão: proteção solar e acompanhamento desde a infância.", "c": "ok"}, {"d": "2027-07-10", "t": "dia", "n": "Dia Nacional da Saúde Ocular", "w": "Data brasileira dedicada à saúde dos olhos (não confundir com o Dia Mundial da Visão, em outubro).", "i": "Checklist de saúde ocular por idade: criança, adulto, 40+, 60+.", "c": "ok"}, {"d": "2027-08-05", "t": "dia", "n": "Dia Nacional da Saúde", "w": "Data brasileira em homenagem a Oswaldo Cruz.", "i": "Saúde completa inclui os olhos: quando foi seu último exame?", "c": "ok"}, {"d": "2027-08-29", "t": "dia", "n": "Dia Nacional de Combate ao Fumo", "w": "Mesmo ângulo do 31/05, voltado à realidade brasileira.", "i": "Parar de fumar também protege a visão (usar se não tiver usado o 31/05).", "c": "ok"}, {"d": "2027-09-01", "t": "mes", "n": "Setembro Verde (doação de órgãos e inclusão)", "w": "A córnea é um dos tecidos mais transplantados no Brasil.", "i": "Um doador pode devolver a visão a mais de uma pessoa.", "c": "ok"}, {"d": "2027-09-21", "t": "dia", "n": "Dia Nacional de Luta da Pessoa com Deficiência", "w": "Inclui a deficiência visual.", "i": "Inclusão de pessoas com deficiência visual e prevenção da cegueira evitável.", "c": "ok"}, {"d": "2027-09-26", "t": "dia", "n": "Dia Mundial da Retina (último domingo de setembro)", "w": "Campanha internacional sobre doenças da retina. Data menos conhecida no Brasil.", "i": "Doenças da retina que não dão sintoma no começo.", "c": "conferir"}, {"d": "2027-09-27", "t": "dia", "n": "Dia Nacional da Doação de Órgãos e Tecidos", "w": "Doação de córnea.", "i": "Doação de córnea: como funciona e por que conversar com a família.", "c": "ok"}, {"d": "2027-10-12", "t": "dia", "n": "Dia das Crianças", "w": "Problemas de visão afetam o aprendizado; muitas crianças não reclamam.", "i": "Sinais de que seu filho pode precisar de óculos.", "c": "ok"}, {"d": "2027-10-14", "t": "dia", "n": "Dia Mundial da Visão (2ª quinta-feira de outubro)", "w": "Principal data mundial da saúde ocular (OMS / IAPB).", "i": "Dia Mundial da Visão: cuide dos seus olhos e de quem você ama.", "c": "ok"}, {"d": "2027-10-15", "t": "dia", "n": "Dia Internacional da Bengala Branca", "w": "Símbolo da autonomia das pessoas cegas.", "i": "Autonomia e inclusão (opcional, perto do Dia Mundial da Visão).", "c": "ok"}, {"d": "2027-10-18", "t": "dia", "n": "Dia do Médico", "w": "Dia de todos os médicos.", "i": "Homenagem aos médicos da casa e aos parceiros.", "c": "ok"}, {"d": "2027-11-01", "t": "mes", "n": "Novembro Azul (saúde do homem)", "w": "Homens procuram menos o médico, inclusive o oftalmologista.", "i": "Homem também precisa de exame de vista: glaucoma e diabetes.", "c": "ok"}, {"d": "2027-11-10", "t": "dia", "n": "Dia Mundial do Ceratocone", "w": "Principal causa de transplante de córnea no Brasil; começa entre 10 e 25 anos. Coçar os olhos é fator de risco.", "i": "Pare de coçar os olhos: o recado do Dia Mundial do Ceratocone.", "c": "ok"}, {"d": "2027-11-14", "t": "dia", "n": "Dia Mundial do Diabetes", "w": "Retinopatia diabética. O CBO faz a campanha \"24 Horas pelo Diabetes\".", "i": "Diabetes e retina: por que o exame de fundo de olho é anual.", "c": "ok"}, {"d": "2027-11-17", "t": "dia", "n": "Dia Nacional da Prematuridade (Novembro Roxo)", "w": "Retinopatia da prematuridade e teste do olhinho. Lei 15.198/2025 fixa 17/11 no Brasil.", "i": "Bebê prematuro precisa de exame de retina.", "c": "ok"}, {"d": "2027-12-01", "t": "mes", "n": "Dezembro Laranja (câncer de pele)", "w": "Câncer de pele também aparece nas pálpebras; sol forte também afeta os olhos.", "i": "Pálpebra também pega sol: óculos com proteção UV e atenção a pintas.", "c": "ok"}, {"d": "2027-12-03", "t": "dia", "n": "Dia Internacional da Pessoa com Deficiência", "w": "Inclui a deficiência visual.", "i": "Inclusão (usar um dos dias de inclusão por ano para não repetir).", "c": "ok"}, {"d": "2027-12-13", "t": "dia", "n": "Dia Nacional do Cego", "w": "Data brasileira contra o preconceito com pessoas cegas.", "i": "Respeito e inclusão, e lembrete de que boa parte da cegueira é evitável.", "c": "ok"}], "laser": [{"d": "2027-01-05", "n": "Pensando em deixar os óculos em 2027? Comece pela avaliação", "pub": "Paciente", "h": "Pensando em deixar os óculos em 2027? O primeiro passo é a avaliação."}, {"d": "2027-01-12", "n": "Você vem e opera. O resto, a gente prepara", "pub": "Médico", "h": "Você vem e opera. O resto, a gente prepara."}, {"d": "2027-01-19", "n": "As 3 perguntas que todo mundo faz antes da cirurgia refrativa", "pub": "Paciente", "h": "As 3 perguntas que todo mundo faz antes da cirurgia refrativa 1. Meu grau pode ser corrigido? · 2. Usa lâmina? · 3. Quanto tempo de recuperação?"}, {"d": "2027-01-26", "n": "Tudo o que a sua agenda cirúrgica precisa, em um só centro", "pub": "Médico", "h": "Tudo o que a sua agenda cirúrgica precisa, em um só centro."}, {"d": "2027-02-02", "n": "Catarata com laser de femtossegundo: pronto para o seu paciente", "pub": "Médico", "h": "Catarata com laser de femtossegundo. Pronto para o seu paciente."}, {"d": "2027-02-09", "n": "Carnaval sem descuidar dos olhos", "pub": "Paciente", "h": "Carnaval sem descuidar dos olhos 5 cuidados para curtir a folia."}, {"d": "2027-02-16", "n": "Sala Limpa: até 10 mil vezes mais limpa que uma sala hospitalar convencional", "pub": "Médico", "h": "Até 10 mil vezes mais limpa que uma sala hospitalar convencional."}, {"d": "2027-02-23", "n": "Ceratocone tem tratamento", "pub": "Paciente", "h": "Ceratocone tem tratamento. Conheça os sinais e as opções."}], "penido": [{"d": "2027-01-06", "n": "2027: mais um capítulo de uma história que começou em 1920", "pub": "", "h": "Um novo ano. O mesmo propósito desde 1920."}, {"d": "2027-01-13", "n": "Ciência desde 1932: os Arquivos do Instituto Penido Burnier", "pub": "", "h": "Ciência desde 1932. Os Arquivos do Instituto Penido Burnier."}, {"d": "2027-01-20", "n": "Fundação Dr. João Penido Burnier: cuidado que vai além do consultório", "pub": "", "h": "Cuidado que vai além do consultório. Fundação Dr. João Penido Burnier, desde 1965."}, {"d": "2027-01-27", "n": "Onde se cuida, também se ensina", "pub": "", "h": "Onde se cuida, também se ensina."}, {"d": "2027-02-03", "n": "Quem faz o Instituto acontecer todos os dias", "pub": "", "h": "Quem faz o Instituto acontecer todos os dias."}, {"d": "2027-02-10", "n": "Dr. João Penido Burnier: o médico que fez Campinas enxergar o futuro", "pub": "", "h": "O médico que fez Campinas enxergar o futuro."}, {"d": "2027-02-17", "n": "Por dentro do Instituto: sete andares dedicados à sua visão", "pub": "", "h": "Sete andares dedicados à sua visão."}, {"d": "2027-02-24", "n": "Um encontro que atravessa gerações", "pub": "", "h": "Um encontro que atravessa gerações."}]};
+const MES=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
+const SEM=['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dOf=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const fmt=x=>String(x.getDate()).padStart(2,'0')+'/'+String(x.getMonth()+1).padStart(2,'0');
+const add=(x,n)=>new Date(x.getFullYear(),x.getMonth(),x.getDate()+n);
+let st={};try{st=JSON.parse(localStorage.getItem('cal2027')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('cal2027',JSON.stringify(st))}catch(e){}};
+
+function suggest(p){
+  const x=dOf(p.d);
+  if(p.t==='mes'){let y=x;while(y.getDay()===0||y.getDay()===6)y=add(y,1);return `<span class="tag warn">Campanha do mês todo · sugestão: postar em ${fmt(y)} (${SEM[y.getDay()]})</span>`}
+  if(x.getDay()===6)return `<span class="tag warn">Cai num sábado · sugestão: postar na sexta ${fmt(add(x,-1))}</span>`;
+  if(x.getDay()===0)return `<span class="tag warn">Cai num domingo · sugestão: postar na sexta ${fmt(add(x,-2))} ou na segunda ${fmt(add(x,1))}</span>`;
+  return '';
+}
+const yn=k=>`<div class="yn" data-k="${esc(k)}"><button type="button" class="s${st[k]==='s'?' on':''}">Sim</button><button type="button" class="n${st[k]==='n'?' on':''}">Não</button></div>`;
+const cls=k=>st[k]==='s'?' yes':st[k]==='n'?' no':'';
+
+function yearStrip(list,tab){
+  const c=Array(12).fill(0);list.forEach(p=>c[dOf(p.d).getMonth()]++);
+  return `<div class="year">${MES.map((m,i)=>`<a href="#${tab}" data-m="${tab}-m${i}" class="${c[i]?'has':''}">${m.slice(0,3)}<span>${c[i]||'–'}</span></a>`).join('')}</div>`;
+}
+function stats(list,tab){
+  const ks=list.map(p=>tab+':'+p.d+':'+p.n);
+  const s=ks.filter(k=>st[k]==='s').length,n=ks.filter(k=>st[k]==='n').length;
+  return `<div class="stat"><span><b>${list.length}</b> postagens</span><span><b>${s}</b> marcadas Sim</span><span><b>${n}</b> marcadas Não</span><span><b>${list.length-s-n}</b> sem marcação</span></div>`;
+}
+function items(list,tab,body){
+  let out='',cur=-1;
+  list.slice().sort((a,b)=>a.d<b.d?-1:1).forEach(p=>{
+    const x=dOf(p.d),k=tab+':'+p.d+':'+p.n;
+    if(x.getMonth()!==cur){cur=x.getMonth();out+=`<p class="month" id="${tab}-m${cur}">${MES[cur]} 2027</p>`}
+    out+=`<article class="item${cls(k)}"><div class="dt">${p.t==='mes'?MES[cur].slice(0,3):fmt(x)}<small>${p.t==='mes'?'mês todo':SEM[x.getDay()]}</small></div><div>${body(p)}</div>${yn(k)}</article>`;
+  });
+  return out;
+}
+function nearPadrao(list){
+  const ds=list.map(p=>dOf(p.d)),a=add(ds[0],-6),b=add(ds[ds.length-1],6);
+  const n=D.padrao.filter(p=>{const x=dOf(p.d);return x>=a&&x<=b});
+  if(!n.length)return '';
+  return `<div class="near"><b>Datas padrão que caem neste período</b> (confira se não batem com a mesma semana):<ul>${n.map(p=>`<li>${p.t==='mes'?MES[dOf(p.d).getMonth()]+' (mês todo)':fmt(dOf(p.d))+' ('+SEM[dOf(p.d).getDay()]+')'}: ${esc(p.n)}</li>`).join('')}</ul></div>`;
+}
+function client(tab,name,lead,list){
+  const body=p=>`${p.pub?`<span class="tag ${p.pub==='Médico'?'med':'pac'}">${esc(p.pub)}</span>`:''}<span class="tag">Imagem</span><p class="nm">${esc(p.n)}</p><p class="idea">Texto da arte: ${esc(p.h)}</p>`;
+  document.getElementById('tab-'+tab).innerHTML=`<h2>${name}</h2><p class="lead">${lead}</p>${yearStrip(list,tab)}${stats(list,tab)}${nearPadrao(list)}${items(list,tab,body)}<p class="lead" style="margin-top:20px">Março a dezembro ainda não foram planejados.</p>`;
+}
+function padrao(){
+  const body=p=>`${suggest(p)}${p.c==='conferir'?'<span class="tag chk">Data menos conhecida, conferir</span>':''}<p class="nm">${esc(p.n)}</p><p class="why">${esc(p.w)}</p><p class="idea">Ideia de post: ${esc(p.i)}</p>`;
+  document.getElementById('tab-padrao').innerHTML=`<h2>Postagens padrão</h2><p class="lead">Datas de saúde ligadas aos olhos em 2027, para usar em qualquer cliente de oftalmologia. Quando a data cai no fim de semana, aparece a sugestão de dia para postar. Clique num mês para ir direto a ele.</p>${yearStrip(D.padrao,'padrao')}${stats(D.padrao,'padrao')}${items(D.padrao,'padrao',body)}`;
+}
+function render(){
+  client('penido','Penido Burnier','Quartas-feiras · só imagem · 100% institucional.',D.penido);
+  client('laser','Laser Campinas','Terças-feiras · só imagem · 2 posts para o paciente e 2 para o médico por mês.',D.laser);
+  padrao();
+}
+function show(){
+  const k=(location.hash||'#penido').slice(1),id=['penido','laser','padrao'].includes(k)?k:'penido';
+  document.querySelectorAll('.tab').forEach(s=>s.classList.toggle('on',s.id==='tab-'+id));
+  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.k===id));
+}
+document.addEventListener('click',e=>{
+  const m=e.target.closest('.year a');
+  if(m){e.preventDefault();const t=document.getElementById(m.dataset.m);if(t)t.scrollIntoView({behavior:'smooth'});return}
+  const b=e.target.closest('.yn button');if(!b)return;
+  const k=b.parentElement.dataset.k,v=b.classList.contains('s')?'s':'n';
+  st[k]=st[k]===v?undefined:v;if(!st[k])delete st[k];save();
+  const y=scrollY;render();show();scrollTo(0,y);
+});
+addEventListener('hashchange',show);
+render();show();
+}
+</script>
+</body>
+</html>
